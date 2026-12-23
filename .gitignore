@@ -28,3 +28,7 @@ yarn-error.log*
 /docs/tools/node_modules
 /docs/tools/package-lock.json
 /.firebase
+docs/dev-redesign/*
+!docs/dev-redesign/screens/
+docs/dev-redesign/screens/*
+!docs/dev-redesign/screens/final-1440-c0.jpg
